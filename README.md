@@ -89,7 +89,3 @@ output:
 ## dependencies
 
 - [go-wincall](https://github.com/carved4/go-wincall) - windows api calls and indirect syscalls
-
-## credits
-
-github.com/carved4
